@@ -1,6 +1,6 @@
 // Builds app/content-es.js: Spanish devotionals + Reina-Valera 1909 verses (public domain) looked up by reference.
 const fs=require('fs'), path=require('path');
-const APP='/home/claude/bibloslifeapp/app', ES='/home/claude/tools/es';
+const APP='/home/claude/bibloslifeapp/app', ES=APP+'/src/es';
 global.window={}; require(APP+'/content.js'); const C=window.VEREDA_CONTENT;
 const enIdx=JSON.parse(fs.readFileSync(APP+'/bible/index.json')), esIdx=JSON.parse(fs.readFileSync(APP+'/bible/rv/index.json'));
 const books={}; const bcache={};

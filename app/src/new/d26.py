@@ -1,0 +1,73 @@
+KEY = "1-4-5"
+LESSON = {
+"image": "wait",
+"en": {
+"prayer": [
+  "Jesus,",
+  "I am tired. Not only in my body, but in my mind and my heart. I have been carrying more than I can hold.",
+  "You said, “Come to me.” So I come, just as I am, without a plan and without an excuse. Give me your rest, the kind that reaches deeper than sleep.",
+  "Teach me to walk with you, and to learn your gentle way.",
+  "In your name, Amen."
+],
+"dev": [
+ ("h", "An Invitation to the Tired"),
+ ("p", "Some tiredness a good night’s sleep can fix. Other kinds do not respond to sleep: the weariness of responsibilities that never end, of trying to be enough, of carrying guilt or grief. If that is where you are, the words of Jesus are for you."),
+ ("v", "Matthew 11:28-30"),
+ ("p", "“Come to me.” Notice that he does not say, *go and fix yourself first,* or *try harder.* He says, **come to me.** The rest is found in a person, not in a technique. Jesus does not hand out a program for managing stress. He offers himself."),
+ ("h", "The Yoke"),
+ ("p", "Then Jesus uses a surprising image: a yoke. A yoke was a wooden frame that joined two animals so that they could pull a load together. It sounds heavy, so why does he call it “easy”?"),
+ ("p", "In the ancient world, a young ox was often paired with an experienced one. The older animal took most of the weight and set the pace. When Jesus says *take my yoke upon you,* he is inviting us to walk beside him, **joined to the One who carries the weight with us.** We do not stop working. We stop working *alone.*"),
+ ("h", "Gentle and Lowly"),
+ ("p", "Jesus describes himself in a striking way: “I am gentle and lowly in heart.” Think about what that means. The Lord of the universe is not harsh with the weary. He is not irritated by our limits. He is gentle. If you have been afraid to come to him because you feel you have failed, hear this: **he is the safest person you could run to.**"),
+ ("h", "The Rhythm of Rest"),
+ ("p", "God built rest into the fabric of life from the very beginning. After creating the world, he rested, not because he was tired, but to show us a rhythm."),
+ ("v", "Psalm 23:2-3"),
+ ("p", "The Shepherd makes us lie down in green pastures. Sometimes we do not rest because we choose not to, and so he *makes* us. Rest is not a luxury or a reward for finishing everything. It is a gift to receive. And notice what follows: “he restores my soul.” **Rest is where God does some of his deepest work.**"),
+ ("h", "How to Come Today"),
+ ("p", "Find ten quiet minutes. Put your phone away. Breathe slowly. Tell Jesus plainly how tired you are, and about everything you are carrying. Then simply sit with him in silence. You do not need to say anything profound. If you have been running on empty, consider one practical change this week: an earlier bedtime, a day off from some demand, or a conversation with someone who can help share the load. **Rest is not quitting. It is trusting.** Tomorrow we will finish this chapter with Paul’s secret of contentment."),
+],
+"quiz": [
+ ("Whom does Jesus invite in Matthew 11:28?", ["The strong and successful", "All who are weary and burdened", "Only the religious", "Only leaders"], 1, "Jesus invites everyone who is weary and heavy laden to come to him."),
+ ("What does the picture of a “yoke” suggest?", ["Carrying a load alone", "Walking side by side with Jesus who shares the load", "Slavery", "Doing nothing"], 1, "A yoke joined two animals, so Jesus invites us to share the work with him."),
+ ("How does Jesus describe his heart?", ["Strict and demanding", "Gentle and lowly", "Distant and silent", "Proud and mighty"], 1, "He says he is gentle and lowly in heart, safe for the weary."),
+ ("What does Psalm 23:2-3 say the Shepherd does?", ["Pushes us to work harder", "Leads us to rest and restores our soul", "Leaves us alone", "Judges our pace"], 1, "The Shepherd makes us lie down in green pastures and restores our soul."),
+],
+"action": "Set aside ten quiet minutes today. Put your phone away, tell Jesus plainly how tired you are, and then sit in silence with him. Choose one practical step toward rest this week.",
+"journal": "Where are you most weary right now? What would it look like to come to Jesus with that tiredness instead of pushing through it?",
+"closing": "Matthew 11:28",
+},
+"es": {
+"prayer": [
+  "Jesús:",
+  "Estoy cansado. No solo en el cuerpo, sino en la mente y en el corazón. He estado cargando más de lo que puedo sostener.",
+  "Dijiste: «Vengan a mí». Así que vengo, tal como soy, sin un plan y sin una excusa. Dame tu descanso, el que llega más hondo que el sueño.",
+  "Enséñame a caminar contigo y a aprender tu manera suave.",
+  "En tu nombre, amén."
+],
+"dev": [
+ ("h", "Una invitación para los cansados"),
+ ("p", "Algún cansancio lo arregla una buena noche de sueño. Otros no responden al sueño: el agotamiento de responsabilidades que nunca terminan, de intentar ser suficiente, de cargar culpa o duelo. Si ahí estás, las palabras de Jesús son para ti."),
+ ("v", "Matthew 11:28-30"),
+ ("p", "«Vengan a mí.» Fíjate en que no dice *vayan y arréglense primero*, ni *esfuércense más.* Dice: **vengan a mí.** El descanso se encuentra en una persona, no en una técnica. Jesús no reparte un programa para manejar el estrés. Se ofrece a sí mismo."),
+ ("h", "El yugo"),
+ ("p", "Luego Jesús usa una imagen sorprendente: un yugo. Un yugo era un armazón de madera que unía a dos animales para que tiraran juntos de una carga. Suena pesado, ¿por qué lo llama «fácil»?"),
+ ("p", "En el mundo antiguo, a un buey joven se le solía emparejar con uno experimentado. El animal mayor cargaba la mayor parte del peso y marcaba el paso. Cuando Jesús dice *tomen mi yugo sobre ustedes*, nos invita a caminar a su lado, **unidos a Aquel que lleva el peso con nosotros.** No dejamos de trabajar. Dejamos de trabajar *solos.*"),
+ ("h", "Manso y humilde"),
+ ("p", "Jesús se describe de una manera llamativa: «soy manso y humilde de corazón». Piensa en lo que eso significa. El Señor del universo no es áspero con los cansados. No se irrita por nuestros límites. Es manso. Si has tenido miedo de acercarte a él porque sientes que has fallado, escucha esto: **él es la persona más segura a la que podrías correr.**"),
+ ("h", "El ritmo del descanso"),
+ ("p", "Dios incorporó el descanso en el tejido de la vida desde el principio. Después de crear el mundo, descansó, no porque estuviera cansado, sino para mostrarnos un ritmo."),
+ ("v", "Psalm 23:2-3"),
+ ("p", "El Pastor nos hace descansar en delicados pastos. A veces no descansamos porque decidimos no hacerlo, y por eso él nos *hace* descansar. El descanso no es un lujo ni un premio por terminarlo todo. Es un regalo para recibir. Y fíjate en lo que sigue: «confortará mi alma». **El descanso es donde Dios hace parte de su obra más profunda.**"),
+ ("h", "Cómo venir hoy"),
+ ("p", "Encuentra diez minutos tranquilos. Aparta el teléfono. Respira despacio. Dile a Jesús con sencillez cuán cansado estás y todo lo que cargas. Luego simplemente siéntate con él en silencio. No necesitas decir nada profundo. Si has estado funcionando sin fuerzas, considera un cambio práctico esta semana: acostarte más temprano, un día libre de alguna exigencia o una conversación con alguien que pueda ayudarte a compartir la carga. **Descansar no es rendirse. Es confiar.** Mañana terminaremos este capítulo con el secreto del contentamiento de Pablo."),
+],
+"quiz": [
+ ("¿A quién invita Jesús en Mateo 11:28?", ["A los fuertes y exitosos", "A todos los que están cansados y cargados", "Solo a los religiosos", "Solo a los líderes"], 1, "Jesús invita a todos los que están trabajados y cargados a venir a él."),
+ ("¿Qué sugiere la imagen del «yugo»?", ["Cargar solos un peso", "Caminar al lado de Jesús, que comparte la carga", "Esclavitud", "No hacer nada"], 1, "Un yugo unía a dos animales, así que Jesús nos invita a compartir la tarea con él."),
+ ("¿Cómo describe Jesús su corazón?", ["Estricto y exigente", "Manso y humilde", "Distante y callado", "Orgulloso y poderoso"], 1, "Dice que es manso y humilde de corazón, un lugar seguro para los cansados."),
+ ("¿Qué dice el Salmo 23:2-3 que hace el Pastor?", ["Nos empuja a trabajar más", "Nos lleva al descanso y restaura nuestra alma", "Nos deja solos", "Juzga nuestro ritmo"], 1, "El Pastor nos hace descansar en delicados pastos y conforta nuestra alma."),
+],
+"action": "Aparta hoy diez minutos tranquilos. Deja el teléfono, dile a Jesús con sencillez cuán cansado estás y luego siéntate en silencio con él. Elige un paso práctico hacia el descanso esta semana.",
+"journal": "¿Dónde estás más cansado ahora? ¿Cómo sería venir a Jesús con ese cansancio en lugar de seguir a la fuerza?",
+},
+}

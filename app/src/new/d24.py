@@ -1,0 +1,71 @@
+KEY = "1-4-3"
+LESSON = {
+"image": "wait",
+"en": {
+"prayer": [
+  "Father,",
+  "My mind loves to run ahead: next week, next year, the things that might go wrong. Today I bring it back to you.",
+  "You are already in my tomorrow. You are not surprised by it, and you are not afraid of it. Help me to leave it in your hands and to live fully in this day.",
+  "Give me peace that does not depend on knowing what will happen.",
+  "In Jesus’ name, Amen."
+],
+"dev": [
+ ("h", "Tomorrow Has Its Own Troubles"),
+ ("p", "Much of our anxiety is not about today at all. It is about tomorrow: the meeting we are dreading, the test results, the bills, the conversation we know is coming. Our minds rehearse conversations that have not happened and disasters that may never arrive. Jesus addresses this directly, at the end of his teaching on worry."),
+ ("v", "Matthew 6:34"),
+ ("p", "This is a remarkably realistic sentence. Jesus does not say that tomorrow will have no troubles. He admits that it will. But he says that **those troubles belong to tomorrow, and so does the grace to meet them.** We are not asked to carry two days at once. One is enough."),
+ ("h", "Planning Is Not Worrying"),
+ ("p", "Does this mean we should never plan? No. The Bible praises wisdom and preparation. The difference is in the attitude. Planning says, *I will prepare as best I can and trust God with the outcome.* Worry says, *I must control everything or something terrible will happen.* James gives us a helpful balance."),
+ ("v", "James 4:13-15"),
+ ("p", "James warns against making plans as if we were in charge of the future. “You do not know what tomorrow will bring.” And so he invites us to add the words, *if the Lord wills.* It is not a magic phrase. It is a way of reminding ourselves that **our days are held in better hands than our own.**"),
+ ("h", "The Future Is Not Empty"),
+ ("p", "When we look ahead, we often imagine the future as a dark and empty room that we must fill with solutions. But God is already there. He is the One who was, who is, and who is to come. Isaiah brings this comfort to a people who feared what lay ahead."),
+ ("v", "Isaiah 41:10"),
+ ("p", "“Fear not, for I am with you.” Not *I will be with you if everything goes well.* **I am with you.** He does not promise that the road will be easy, but that he will be on it. Whatever tomorrow holds, he has already gone ahead."),
+ ("h", "Bringing Your Mind Back"),
+ ("p", "When your thoughts race ahead, try this simple practice. Stop and name where you are right now: the chair you sit in, the sounds around you, the breath in your lungs. Then pray a short prayer: *Lord, you are here, in this moment. Give me what I need for now.* **Anxiety lives in the future. Faith lives in the present, where God is.** If you have a real task for tomorrow, write it down so you can release it. Then turn your attention back to what is in front of you. Tomorrow we will look at God’s daily provision, and why “enough” is a gift."),
+],
+"quiz": [
+ ("What does Jesus say about tomorrow in Matthew 6:34?", ["It will be free of trouble", "Do not worry, tomorrow will have its own worries", "Plan everything in advance", "Ignore it completely"], 1, "Jesus says each day has enough trouble of its own, so we should not worry about tomorrow."),
+ ("How is planning different from worrying?", ["Planning avoids God", "Planning prepares and trusts God, worry tries to control", "They are the same", "Worry is wise"], 1, "Planning prepares while trusting God with the outcome. Worry tries to control the future."),
+ ("What does James 4:13-15 teach?", ["Never make plans", "Hold our plans humbly, knowing the Lord is in control", "Plans always succeed", "The future is certain"], 1, "James reminds us that we do not know tomorrow, so we plan with the words “if the Lord wills.”"),
+ ("What promise does Isaiah 41:10 give?", ["The road will be easy", "God is with us and will strengthen us", "We will never be afraid", "We will know the future"], 1, "God says he is with us, strengthens us, and upholds us."),
+],
+"action": "When your mind jumps to tomorrow today, pause and name three things you can see, hear or feel right now. Pray: “Lord, you are here. Give me what I need for now.”",
+"journal": "What future event has been stealing your peace today? What would it look like to leave it with God until tomorrow?",
+"closing": "Matthew 6:34",
+},
+"es": {
+"prayer": [
+  "Padre:",
+  "Mi mente ama correr hacia adelante: la próxima semana, el próximo año, las cosas que podrían salir mal. Hoy la traigo de vuelta a ti.",
+  "Tú ya estás en mi mañana. No te sorprende ni te asusta. Ayúdame a dejarlo en tus manos y a vivir plenamente este día.",
+  "Dame una paz que no dependa de saber lo que va a pasar.",
+  "En el nombre de Jesús, amén."
+],
+"dev": [
+ ("h", "El mañana tiene sus propios problemas"),
+ ("p", "Gran parte de nuestra ansiedad no trata de hoy en absoluto. Trata del mañana: la reunión que tememos, los resultados de los exámenes, las cuentas, la conversación que sabemos que viene. Nuestra mente ensaya conversaciones que no han ocurrido y desastres que quizás nunca lleguen. Jesús aborda esto directamente al final de su enseñanza sobre la preocupación."),
+ ("v", "Matthew 6:34"),
+ ("p", "Es una frase notablemente realista. Jesús no dice que el mañana no tendrá problemas. Admite que los tendrá. Pero dice que **esos problemas pertenecen al mañana, y también la gracia para enfrentarlos.** No se nos pide cargar con dos días a la vez. Uno es suficiente."),
+ ("h", "Planear no es preocuparse"),
+ ("p", "¿Significa esto que nunca debemos planear? No. La Biblia elogia la sabiduría y la preparación. La diferencia está en la actitud. Planear dice: *me prepararé lo mejor que pueda y confiaré a Dios el resultado.* La preocupación dice: *debo controlarlo todo o algo terrible sucederá.* Santiago nos da un equilibrio útil."),
+ ("v", "James 4:13-15"),
+ ("p", "Santiago advierte contra hacer planes como si estuviéramos a cargo del futuro. «No saben lo que será mañana.» Y por eso nos invita a añadir las palabras *si el Señor quiere.* No es una frase mágica. Es una manera de recordarnos que **nuestros días están en mejores manos que las nuestras.**"),
+ ("h", "El futuro no está vacío"),
+ ("p", "Cuando miramos hacia adelante, solemos imaginar el futuro como una habitación oscura y vacía que debemos llenar de soluciones. Pero Dios ya está allí. Es el que era, el que es y el que ha de venir. Isaías lleva este consuelo a un pueblo que temía lo que venía."),
+ ("v", "Isaiah 41:10"),
+ ("p", "«No temas, porque yo estoy contigo.» No dice *estaré contigo si todo sale bien.* **Estoy contigo.** No promete que el camino será fácil, sino que él estará en él. Sea lo que sea que traiga el mañana, él ya fue por delante."),
+ ("h", "Traer tu mente de vuelta"),
+ ("p", "Cuando tus pensamientos corran hacia adelante, prueba esta práctica sencilla. Detente y nombra dónde estás ahora mismo: la silla en que te sientas, los sonidos a tu alrededor, el aire en tus pulmones. Luego haz una oración corta: *Señor, estás aquí, en este momento. Dame lo que necesito ahora.* **La ansiedad vive en el futuro. La fe vive en el presente, donde está Dios.** Si tienes una tarea real para mañana, anótala para poder soltarla. Luego vuelve tu atención a lo que tienes delante. Mañana veremos la provisión diaria de Dios y por qué «lo suficiente» es un regalo."),
+],
+"quiz": [
+ ("¿Qué dice Jesús del mañana en Mateo 6:34?", ["Que estará libre de problemas", "Que no nos preocupemos, el mañana traerá su propio afán", "Que planifiquemos todo con anticipación", "Que lo ignoremos por completo"], 1, "Jesús dice que cada día tiene su propio mal, así que no nos preocupemos por el mañana."),
+ ("¿En qué se diferencia planear de preocuparse?", ["Planear evita a Dios", "Planear prepara y confía en Dios, la preocupación intenta controlar", "Son lo mismo", "Preocuparse es sabio"], 1, "Planear prepara confiando a Dios el resultado. La preocupación intenta controlar el futuro."),
+ ("¿Qué enseña Santiago 4:13-15?", ["Nunca hacer planes", "Sostener nuestros planes con humildad, sabiendo que el Señor tiene el control", "Que los planes siempre salen bien", "Que el futuro es seguro"], 1, "Santiago nos recuerda que no sabemos el mañana, así que planeamos diciendo «si el Señor quiere»."),
+ ("¿Qué promesa da Isaías 41:10?", ["Que el camino será fácil", "Que Dios está con nosotros y nos fortalece", "Que nunca tendremos miedo", "Que conoceremos el futuro"], 1, "Dios dice que está con nosotros, nos esfuerza y nos sustenta."),
+],
+"action": "Cuando hoy tu mente salte al mañana, detente y nombra tres cosas que puedes ver, oír o sentir ahora mismo. Ora: «Señor, estás aquí. Dame lo que necesito ahora».",
+"journal": "¿Qué evento futuro te ha robado la paz hoy? ¿Cómo sería dejarlo en manos de Dios hasta mañana?",
+},
+}
